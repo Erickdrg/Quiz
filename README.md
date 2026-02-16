@@ -13,6 +13,9 @@ Se mostraran las 3 interfaces más importantes de la aplicación.
 
 Es la pantalla de inicio donde el usuario puede observar los 5 temas disponibles (Haskell, Python, Java, Flutter, Mercados). Cada 
 tema está presentado con una tarjeta con colores diferentes.
+
+![img1](https://github.com/user-attachments/assets/19f31c28-b226-4be5-a9d6-066b547f7547)
+
   
 <br>
 
@@ -20,12 +23,18 @@ tema está presentado con una tarjeta con colores diferentes.
 
 Interfaz dinámica donde se presentan las preguntas:
 
+![img2](https://github.com/user-attachments/assets/89a9b285-007c-4e02-b99d-013a59c39b77)
+
+
 <br>
 
 ## Diálogo de resultados
 
 Al terminar las 10 preguntas de un tema, se despliega un cuadro de diálogo (AlertDialog) que muestra el puntaje final y un
 botón de navegación para volver al menú principal y poder elegir un nuevo tema.
+
+![img3](https://github.com/user-attachments/assets/31c1bb31-5ce7-47c7-b42e-11c468d7c8bd)
+
 
 <br>
 
